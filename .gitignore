@@ -1,0 +1,16 @@
+# Abhängigkeiten und Build
+node_modules/
+.expo/
+dist/
+android/
+ios/
+*.apk
+*.aab
+
+# Lokale Daten und Geheimnisse (echte Finanzdaten nie ins Repo)
+*.db
+*.db-journal
+*.csv
+*.env
+.env*
+google-services.json.bak
